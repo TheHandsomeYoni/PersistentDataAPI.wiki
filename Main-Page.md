@@ -13,7 +13,8 @@ First, you'll have to add this repository and dependency to your pom.xml file in
 
 Repository:
 
-```		<repository>
+```xml
+		<repository>
 		    <id>jitpack.io</id>
 		    <url>https://jitpack.io</url>
 		</repository>
@@ -21,7 +22,8 @@ Repository:
 
 Dependency:
 
-```	<dependency>
+```xml
+	<dependency>
 	    <groupId>com.github.User</groupId>
 	    <artifactId>Repo</artifactId>
 	    <version>Tag</version>
