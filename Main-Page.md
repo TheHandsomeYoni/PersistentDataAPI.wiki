@@ -13,20 +13,20 @@ First, you'll have to add this repository and dependency to your pom.xml file in
 
 Repository:
 
-`		<repository>
+```		<repository>
 		    <id>jitpack.io</id>
 		    <url>https://jitpack.io</url>
 		</repository>
-`
+```
 
 Dependency:
 
-`	<dependency>
+```	<dependency>
 	    <groupId>com.github.User</groupId>
 	    <artifactId>Repo</artifactId>
 	    <version>Tag</version>
 	</dependency>
-`
+```
 
 After adding these, and reloading the pom.xml file, no error should be found. Now the API can be initialized through the-
 
@@ -35,10 +35,11 @@ When approaching the API, it should be approached from the main class, and only 
 
 To initialize the API:
 
-`@Override
+```java
+@Override
     public void onEnable() {
         PersistentDataAPI api = new PersistentDataAPI(this);
 
     }
-`
+```
 The class persistentDataAPI accepts variables from the type JavaPlugin, which the main class extends. These steps are mandatory for the API's operation.
