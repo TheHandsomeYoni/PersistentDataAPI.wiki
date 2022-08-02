@@ -10,6 +10,8 @@ This API is relatively easy to use.
 
 First of all, you'll have to install the API's repository and dependency
 
+**The following steps are mandatory for the API's operation.**
+
 ## Pom.xml
 First, you'll have to add this repository and dependency to your pom.xml file in the requested project.
 
@@ -49,5 +51,3 @@ To initialize the API:
     }
 ```
 The class persistentDataAPI accepts variables from the type JavaPlugin, which the main class extends. 
-
-**These steps are mandatory for the API's operation.**
