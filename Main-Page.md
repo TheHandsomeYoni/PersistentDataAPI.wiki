@@ -14,20 +14,20 @@ First, you'll have to add this repository and dependency to your pom.xml file in
 Repository:
 
 ```xml
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
 ```
 
 Dependency:
 
 ```xml
-	<dependency>
-	    <groupId>com.github.User</groupId>
-	    <artifactId>Repo</artifactId>
-	    <version>Tag</version>
-	</dependency>
+<dependency>
+<groupId>com.github.User</groupId>
+    <artifactId>Repo</artifactId>
+    <version>Tag</version>
+</dependency>
 ```
 
 After adding these, and reloading the pom.xml file, no error should be found. Now the API can be initialized through the-
