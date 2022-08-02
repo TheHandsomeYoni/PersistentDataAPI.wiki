@@ -2,7 +2,7 @@
 
 This is PersistentsDataAPI's official wiki.
 
-In this wiki, you'll find all information you'll have to know about the usage.
+In this wiki, you'll find all information you have to know about the usage of the api.
 
 
 # Instalation
