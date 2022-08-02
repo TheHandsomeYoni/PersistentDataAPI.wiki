@@ -1,15 +1,17 @@
 # Welcome!
 
 This is PersistentsDataAPI's official wiki.
+
 In this wiki, you'll find all information you'll have to know about the usage.
 
 
 # Instalation
 This API is relatively easy to use. 
+
 First of all, you'll have to install the API's repository and dependency
 
 ## Pom.xml
-First, you'll have to add this repository and dependency to your pom.xml file in the requested project. EX:
+First, you'll have to add this repository and dependency to your pom.xml file in the requested project.
 
 Repository:
 
@@ -30,10 +32,12 @@ Dependency:
 </dependency>
 ```
 
-After adding these, and reloading the pom.xml file, no error should be found. Now the API can be initialized through the-
+After adding these, and reloading the pom.xml file, no error should be found. 
+
+Now the API can be initialized through the-
 
 ## Main Class
-When approaching the API, it should be approached from the main class, and only the main class.
+When approaching the API, it should be approached from the main class and only the main class.
 
 To initialize the API:
 
@@ -44,4 +48,6 @@ To initialize the API:
 
     }
 ```
-The class persistentDataAPI accepts variables from the type JavaPlugin, which the main class extends. These steps are mandatory for the API's operation.
+The class persistentDataAPI accepts variables from the type JavaPlugin, which the main class extends. 
+
+**These steps are mandatory for the API's operation.**
