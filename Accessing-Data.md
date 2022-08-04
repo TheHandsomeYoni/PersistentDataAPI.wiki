@@ -16,4 +16,8 @@ The method used to access persistent data is:
 
 After accessing an object's Dataregistry, we can use some methods:
 
+| Method       |   Parameters | Description |
+| ------------- | ------------- | ------------- |
+
+
 
