@@ -17,8 +17,8 @@ The method used to access persistent data is:
 After accessing an object's Dataregistry, we can use some methods:
 
 | Method       |   Parameters | throws | Description |
-| ------------- | ------------- | ------------- |
-| registerData() | player / item / block, AbstractPersistentData / dataName, dataValue | DataException if data already exists | Registers a new data |
+| ------------- | ------------- | ------------- | ------------- |
+| registerData() | player / item / block, AbstractPersistentData / dataName, dataValue | DataException if data already exists | Registers a new data **That doesn't exist** |
 | unregisterData() | player / item / block, AbstractPersistentData / dataName | DataException if data doesn't exist | Deletes a registered data | 
 
 
