@@ -18,6 +18,7 @@ After accessing an object's Dataregistry, we can use some methods:
 
 | Method       |   Parameters | Description |
 | ------------- | ------------- | ------------- |
+| registerData() | player/item/block, AbstractPersistentData/dataName, dataValue | Registers a new data **That wasn't registered yet**
 
 
 
