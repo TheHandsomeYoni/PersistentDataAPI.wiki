@@ -18,7 +18,7 @@ After accessing an object's Dataregistry, we can use some methods:
 
 | Method       |   Parameters | throws | Description |
 | ------------- | ------------- | ------------- |
-| registerData() | player / item / block, AbstractPersistentData / dataName, dataValue | DataException if data already exists | Registers a new data **That wasn't registered yet** |
+| registerData() | player / item / block, AbstractPersistentData / dataName, dataValue | DataException if data already exists | Registers a new data |
 | unregisterData() | player / item / block, AbstractPersistentData / dataName | DataException if data doesn't exist | Deletes a registered data | 
 
 
